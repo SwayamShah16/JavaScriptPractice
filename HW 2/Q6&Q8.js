@@ -5,7 +5,7 @@ function Payment(isPaid){
         }
    }
    catch(err){
-        console.log("Payment failed or network issue");
+        console.log(err.name);
    }
    finally{
         console.log("Task Completed");

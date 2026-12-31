@@ -1,5 +1,5 @@
 function item(quantity) {
-    if (quantity === 0) {
+    if (quantity == 0) {
         throw new Error("Quantity out of stock");
     }
 }

@@ -22,12 +22,12 @@
         b1.addEventListener("click",()=>{
             const name = document.getElementById("name").value
             const price = document.getElementById("price").value
-            const priceReg = /^[1-9]$/
+            const priceReg = /^[1-9]+$/
             const quan = document.getElementById("quan").value
             const cust = document.getElementById("cust").value
-            const custReg = /^[A-Za-z]$/
+            const custReg = /^[A-Za-z]+$/
             const add = document.getElementById("add").value
-            if (name.length < 0 ) {
+            if (name.length < 2) {
                 alert("Product Name should not be empty")
             } 
             else if(!priceReg.test(price)){

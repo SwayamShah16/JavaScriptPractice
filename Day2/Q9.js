@@ -8,12 +8,12 @@ class InvalidAge extends Error{
 function validate(age){
     if (age<18) {
         try {
-            throw new InvalidAge("");
+            throw new InvalidAge("Age is Invalid");
         } catch (error) {
-            console.log(error.name+":"+error.message);
+            console.log(error.name+" : "+error.message);
         }
     } else {
-        console.log("Age is not valid");
+        console.log("Age is valid");
         
     }
 }
